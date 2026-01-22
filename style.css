@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    /* /* border: 2px solid black;  */
+}
+
+.box {
+    /* /* display: flex; */
+    justify-content: center;
+    /* /* align-items: center;  */
+    height: 500px;
+    /* width: 350px; */
+    border-radius: 10px;
+    /* /* border: 2px solid red;  */
+    background: #F7ACCF;
+    padding: 10px 10px;
+}
+
+.preview_img {
+    overflow: hidden;
+    /* /* border: 1px solid green;  */
+    margin: 10px 10px;
+    /* /* padding: 90px 20px;  */
+}
+
+img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    width: 310px;
+    height: 100%;
+    border-radius: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    object-fit: contain;
+}
+
+.filters {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    padding: 10px;
+    line-height: 1.5rem;
+}
+
+.fil1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.filters input[type="range"] {
+    width: 200px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn {
+    background: #D991BA;
+    padding: 10px;
+    margin: 5px;
+    font-weight: 700;
+    font-size: 20px;
+    border-radius: 50%;
+    border: none;
+    box-shadow: 3px 3px 3px pink;
+    cursor: pointer;
+}
+
+.reverse {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    margin: 20px;
+}
+
+.btn1 {
+    padding: 15px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    background: #D991BA;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 3px 3px 3px pink;
+    color: #fff;
+    cursor: pointer;
+}
+
+.btnDownload {
+    padding: 15px;
+    background-color: #D991BA;
+    border: none;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #fff;
+    box-shadow: 3px 3px 3px pink;
+    cursor: pointer;
+}
+     /* .disabled {
+    pointer-events: none;
+    opacity: 0.5;
+} */
